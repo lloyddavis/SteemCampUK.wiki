@@ -1,4 +1,4 @@
-SteemCampUK was announced by @lloyddavis on Steemit.
+SteemCampUK was announced by @lloyddavis [on Steemit](https://steemit.com/community/@lloyddavis/let-s-do-steemcampuk).
 
 It is a participant-led unconference for people interested in Steemit and the Steem blockchain.
 
